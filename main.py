@@ -31,8 +31,6 @@ from fastapi import FastAPI
 from google.adk.cli.fast_api import get_fast_api_app
 from google.cloud import logging as google_cloud_logging
 
-# from ag_ui_adk import add_adk_fastapi_endpoint
-# from data_science.agent import root_agent
 
 # Load environment variables from .env file
 load_dotenv()
@@ -65,12 +63,9 @@ else:
 # Create FastAPI app with appropriate arguments
 app: FastAPI = get_fast_api_app(**app_args)
 
-app.title = "data_science"
-app.description = "Data Science Agent"
+app.title = "mahi-data-science"
+app.description = "Mahi Data Science Agent"
 
-
-# # Add the ADK endpoint
-# add_adk_fastapi_endpoint(app, root_agent, path="/")
 
 if __name__ == "__main__":
     load_dotenv()

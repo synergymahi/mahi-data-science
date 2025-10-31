@@ -494,6 +494,11 @@ from the working directory:
     ```
     Select the data_science from the dropdown
 
+1.  Run agent with main.py file:
+    ```bash
+    uv run main.py
+    ```
+
 
 
 ### Example Agent Interaction
